@@ -5,3 +5,9 @@ I trained a convolutional neural network (CNN) to map raw pixels from a single f
 
 
 
+
+## Prototype notes
+
+This is an early prototype. Camera frames -> CNN -> steering prediction.
+
+Limitations: prototype scale, lighting and dataset size affect performance and generalisation.
